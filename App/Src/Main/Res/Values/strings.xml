@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TONY</string>
+    <string name="m0_milestone_label">MILESTONE M0 • NATIVE FOUNDATION</string>
+    <string name="m0_subtitle">Personal AI Voice Assistant\nKotlin • Jetpack Compose • Android</string>
+    <string name="m0_status_title">Cloud APK Build Verified</string>
+    <string name="m0_next_step_note">M0 foundation is installed. Confirm this screen loads cleanly before starting M1 (full 13-screen UI and navigation).</string>
+</resources>
